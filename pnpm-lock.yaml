@@ -5,7 +5,7 @@ settings:
   excludeLinksFromLockfile: false
 
 overrides:
-  '@module-federation/error-codes': 2.9.0
+  '@module-federation/error-codes': 2.9.4
   '@module-federation/metro': 2.9.0
   '@module-federation/metro-plugin-rnef': 2.9.0
   '@module-federation/sdk': 2.9.0
@@ -1330,8 +1330,8 @@ packages:
       vue-tsc:
         optional: true
 
-  '@module-federation/error-codes@2.9.0':
-    resolution: {integrity: sha512-IGpd+VRlji3NyGOGGTsk7YEmPRKcDoBK4YHqIuP+OQwyb2YhHCUHO2vW9RXeQxCuKwi+c6xkTweRYG+Umy+0Zw==}
+  '@module-federation/error-codes@2.9.4':
+    resolution: {integrity: sha512-4JjaxBlQisDfkCTnMC4BaHphJRnlIYeobBNCgYSQY8xSnh1Y6rFFBHX7gyObDTJk66IrAB765G7xA9VYCcLB/g==}
 
   '@module-federation/managers@2.9.0':
     resolution: {integrity: sha512-8KhB2PF4g+M0hGaethU1H4GVWabLn5sF5TvnM6VxgAcDL4TfLY8aC/YobAXHG/SV0jpU5lsGe6s6xy6ccV0MQw==}
@@ -5906,7 +5906,7 @@ snapshots:
 
   '@module-federation/dts-plugin@2.9.0(typescript@5.0.4)':
     dependencies:
-      '@module-federation/error-codes': 2.9.0
+      '@module-federation/error-codes': 2.9.4
       '@module-federation/managers': 2.9.0
       '@module-federation/sdk': 2.9.0
       '@module-federation/third-party-dts-extractor': 2.9.0
@@ -5919,7 +5919,7 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  '@module-federation/error-codes@2.9.0': {}
+  '@module-federation/error-codes@2.9.4': {}
 
   '@module-federation/managers@2.9.0':
     dependencies:
@@ -5953,12 +5953,12 @@ snapshots:
 
   '@module-federation/runtime-core@2.9.0':
     dependencies:
-      '@module-federation/error-codes': 2.9.0
+      '@module-federation/error-codes': 2.9.4
       '@module-federation/sdk': 2.9.0
 
   '@module-federation/runtime@2.9.0':
     dependencies:
-      '@module-federation/error-codes': 2.9.0
+      '@module-federation/error-codes': 2.9.4
       '@module-federation/runtime-core': 2.9.0
       '@module-federation/sdk': 2.9.0
 
@@ -6340,7 +6340,9 @@ snapshots:
       metro-runtime: 0.82.5
     transitivePeerDependencies:
       - '@babel/core'
+      - bufferutil
       - supports-color
+      - utf-8-validate
 
   '@react-native/new-app-screen@0.80.3(@types/react@19.2.14)(react-native@0.80.0(@babel/core@7.29.6)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))(react@19.3.1)':
     dependencies:
