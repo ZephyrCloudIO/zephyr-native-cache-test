@@ -28,9 +28,9 @@
     "nestedMini": "zephyr:cache-test-nested-mini.zephyr-native-cache-test.zephyrcloudio@testflight"
   },
   "devDependencies": {
-    "@babel/core": "7.29.6",
-    "@babel/preset-env": "7.29.2",
-    "@babel/runtime": "7.29.2",
+    "@babel/core": "7.29.13",
+    "@babel/preset-env": "7.29.14",
+    "@babel/runtime": "7.29.15",
     "@module-federation/metro": "2.9.0",
     "@module-federation/metro-plugin-rnef": "2.9.0",
     "@module-federation/runtime": "2.9.0",
