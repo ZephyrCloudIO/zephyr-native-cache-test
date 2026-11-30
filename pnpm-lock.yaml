@@ -7,7 +7,7 @@ settings:
 overrides:
   '@module-federation/error-codes': 2.9.4
   '@module-federation/metro': 2.9.4
-  '@module-federation/metro-plugin-rnef': 2.9.0
+  '@module-federation/metro-plugin-rnef': 2.9.4
   '@module-federation/sdk': 2.9.0
   '@module-federation/runtime-core': 2.9.0
   '@module-federation/runtime': 2.9.0
@@ -66,8 +66,8 @@ importers:
         specifier: 2.9.4
         version: 2.9.4(@babel/types@7.29.15)(metro-config@0.82.5)(metro-file-map@0.82.5)(metro-resolver@0.82.5)(metro-source-map@0.82.5)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))(react@19.3.1)(typescript@5.0.4)
       '@module-federation/metro-plugin-rnef':
-        specifier: 2.9.0
-        version: 2.9.0(@module-federation/metro@2.9.4(@babel/types@7.29.15)(metro-config@0.82.5)(metro-file-map@0.82.5)(metro-resolver@0.82.5)(metro-source-map@0.82.5)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))(react@19.3.1)(typescript@5.0.4))(@rnef/tools@0.7.28)
+        specifier: 2.9.4
+        version: 2.9.4(@module-federation/metro@2.9.4(@babel/types@7.29.15)(metro-config@0.82.5)(metro-file-map@0.82.5)(metro-resolver@0.82.5)(metro-source-map@0.82.5)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))(react@19.3.1)(typescript@5.0.4))(@rnef/tools@0.7.28)
       '@module-federation/runtime':
         specifier: 2.9.0
         version: 2.9.0
@@ -160,8 +160,8 @@ importers:
         specifier: 2.9.4
         version: 2.9.4(@babel/types@7.29.15)(metro-config@0.82.5)(metro-file-map@0.82.5)(metro-resolver@0.82.5)(metro-source-map@0.82.5)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))(react@19.3.1)(typescript@5.0.4)
       '@module-federation/metro-plugin-rnef':
-        specifier: 2.9.0
-        version: 2.9.0(@module-federation/metro@2.9.4(@babel/types@7.29.15)(metro-config@0.82.5)(metro-file-map@0.82.5)(metro-resolver@0.82.5)(metro-source-map@0.82.5)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))(react@19.3.1)(typescript@5.0.4))(@rnef/tools@0.7.28)
+        specifier: 2.9.4
+        version: 2.9.4(@module-federation/metro@2.9.4(@babel/types@7.29.15)(metro-config@0.82.5)(metro-file-map@0.82.5)(metro-resolver@0.82.5)(metro-source-map@0.82.5)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))(react@19.3.1)(typescript@5.0.4))(@rnef/tools@0.7.28)
       '@module-federation/runtime':
         specifier: 2.9.0
         version: 2.9.0
@@ -257,8 +257,8 @@ importers:
         specifier: 2.9.4
         version: 2.9.4(@babel/types@7.29.15)(metro-config@0.82.5)(metro-file-map@0.82.5)(metro-resolver@0.82.5)(metro-source-map@0.82.5)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))(react@19.3.1)(typescript@5.0.4)
       '@module-federation/metro-plugin-rnef':
-        specifier: 2.9.0
-        version: 2.9.0(@module-federation/metro@2.9.4(@babel/types@7.29.15)(metro-config@0.82.5)(metro-file-map@0.82.5)(metro-resolver@0.82.5)(metro-source-map@0.82.5)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))(react@19.3.1)(typescript@5.0.4))(@rnef/tools@0.7.28)
+        specifier: 2.9.4
+        version: 2.9.4(@module-federation/metro@2.9.4(@babel/types@7.29.15)(metro-config@0.82.5)(metro-file-map@0.82.5)(metro-resolver@0.82.5)(metro-source-map@0.82.5)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))(react@19.3.1)(typescript@5.0.4))(@rnef/tools@0.7.28)
       '@module-federation/runtime':
         specifier: 2.9.0
         version: 2.9.0
@@ -1589,8 +1589,8 @@ packages:
   '@module-federation/managers@2.9.4':
     resolution: {integrity: sha512-lUrZ0NNloZ29xqafwNah82a/1RgW+RRgpbPGnKaXUptENpGiH9Ky3wqmAGSrQCNtv2o9N+UbzLjGVyT4T+qJpA==}
 
-  '@module-federation/metro-plugin-rnef@2.9.0':
-    resolution: {integrity: sha512-b+5YE/G/vpmxXeo5Q3UDzwpUB7ZOFb7nEcddennvhtkaNm67ZrIoH3kGusylzG3nZsQz2inZroIhzxnblOeQAw==}
+  '@module-federation/metro-plugin-rnef@2.9.4':
+    resolution: {integrity: sha512-RnuL839EX0rs+IIiqxo3wieOCYorO9p2JjPjlClQfTY+ilnDCjnnDGV/z+FwGiU3uLEZX/xR9RZU6P5p0bHoJg==}
     peerDependencies:
       '@module-federation/metro': 2.9.4
       '@rnef/tools': ^0.7.18
@@ -6526,7 +6526,7 @@ snapshots:
     dependencies:
       '@module-federation/sdk': 2.9.0
 
-  '@module-federation/metro-plugin-rnef@2.9.0(@module-federation/metro@2.9.4(@babel/types@7.29.15)(metro-config@0.82.5)(metro-file-map@0.82.5)(metro-resolver@0.82.5)(metro-source-map@0.82.5)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))(react@19.3.1)(typescript@5.0.4))(@rnef/tools@0.7.28)':
+  '@module-federation/metro-plugin-rnef@2.9.4(@module-federation/metro@2.9.4(@babel/types@7.29.15)(metro-config@0.82.5)(metro-file-map@0.82.5)(metro-resolver@0.82.5)(metro-source-map@0.82.5)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))(react@19.3.1)(typescript@5.0.4))(@rnef/tools@0.7.28)':
     dependencies:
       '@module-federation/metro': 2.9.4(@babel/types@7.29.15)(metro-config@0.82.5)(metro-file-map@0.82.5)(metro-resolver@0.82.5)(metro-source-map@0.82.5)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))(react@19.3.1)(typescript@5.0.4)
       '@rnef/tools': 0.7.28

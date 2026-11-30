@@ -60,7 +60,7 @@
     "overrides": {
       "@module-federation/error-codes": "2.9.4",
       "@module-federation/metro": "2.9.4",
-      "@module-federation/metro-plugin-rnef": "2.9.0",
+      "@module-federation/metro-plugin-rnef": "2.9.4",
       "@module-federation/sdk": "2.9.0",
       "@module-federation/runtime-core": "2.9.0",
       "@module-federation/runtime": "2.9.0"
