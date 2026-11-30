@@ -6,7 +6,7 @@ settings:
 
 overrides:
   '@module-federation/error-codes': 2.9.4
-  '@module-federation/metro': 2.9.0
+  '@module-federation/metro': 2.9.4
   '@module-federation/metro-plugin-rnef': 2.9.0
   '@module-federation/sdk': 2.9.0
   '@module-federation/runtime-core': 2.9.0
@@ -63,11 +63,11 @@ importers:
         specifier: 7.29.15
         version: 7.29.15
       '@module-federation/metro':
-        specifier: 2.9.0
-        version: 2.9.0(@babel/types@7.29.15)(metro-config@0.82.5)(metro-file-map@0.82.5)(metro-resolver@0.82.5)(metro-source-map@0.82.5)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))(react@19.3.1)(typescript@5.0.4)
+        specifier: 2.9.4
+        version: 2.9.4(@babel/types@7.29.15)(metro-config@0.82.5)(metro-file-map@0.82.5)(metro-resolver@0.82.5)(metro-source-map@0.82.5)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))(react@19.3.1)(typescript@5.0.4)
       '@module-federation/metro-plugin-rnef':
         specifier: 2.9.0
-        version: 2.9.0(@module-federation/metro@2.9.0(@babel/types@7.29.15)(metro-config@0.82.5)(metro-file-map@0.82.5)(metro-resolver@0.82.5)(metro-source-map@0.82.5)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))(react@19.3.1)(typescript@5.0.4))(@rnef/tools@0.7.28)
+        version: 2.9.0(@module-federation/metro@2.9.4(@babel/types@7.29.15)(metro-config@0.82.5)(metro-file-map@0.82.5)(metro-resolver@0.82.5)(metro-source-map@0.82.5)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))(react@19.3.1)(typescript@5.0.4))(@rnef/tools@0.7.28)
       '@module-federation/runtime':
         specifier: 2.9.0
         version: 2.9.0
@@ -127,7 +127,7 @@ importers:
         version: 5.0.4
       zephyr-metro-plugin:
         specifier: 1.2.4
-        version: 1.2.4(@module-federation/metro@2.9.0(@babel/types@7.29.15)(metro-config@0.82.5)(metro-file-map@0.82.5)(metro-resolver@0.82.5)(metro-source-map@0.82.5)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))(react@19.3.1)(typescript@5.0.4))(@rnef/tools@0.7.28)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))
+        version: 1.2.4(@module-federation/metro@2.9.4(@babel/types@7.29.15)(metro-config@0.82.5)(metro-file-map@0.82.5)(metro-resolver@0.82.5)(metro-source-map@0.82.5)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))(react@19.3.1)(typescript@5.0.4))(@rnef/tools@0.7.28)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))
       zephyr-metro-rnef-plugin:
         specifier: workspace:*
         version: link:../../packages/zephyr-metro-rnef-plugin
@@ -157,11 +157,11 @@ importers:
         specifier: 7.29.15
         version: 7.29.15
       '@module-federation/metro':
-        specifier: 2.9.0
-        version: 2.9.0(@babel/types@7.29.15)(metro-config@0.82.5)(metro-file-map@0.82.5)(metro-resolver@0.82.5)(metro-source-map@0.82.5)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))(react@19.3.1)(typescript@5.0.4)
+        specifier: 2.9.4
+        version: 2.9.4(@babel/types@7.29.15)(metro-config@0.82.5)(metro-file-map@0.82.5)(metro-resolver@0.82.5)(metro-source-map@0.82.5)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))(react@19.3.1)(typescript@5.0.4)
       '@module-federation/metro-plugin-rnef':
         specifier: 2.9.0
-        version: 2.9.0(@module-federation/metro@2.9.0(@babel/types@7.29.15)(metro-config@0.82.5)(metro-file-map@0.82.5)(metro-resolver@0.82.5)(metro-source-map@0.82.5)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))(react@19.3.1)(typescript@5.0.4))(@rnef/tools@0.7.28)
+        version: 2.9.0(@module-federation/metro@2.9.4(@babel/types@7.29.15)(metro-config@0.82.5)(metro-file-map@0.82.5)(metro-resolver@0.82.5)(metro-source-map@0.82.5)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))(react@19.3.1)(typescript@5.0.4))(@rnef/tools@0.7.28)
       '@module-federation/runtime':
         specifier: 2.9.0
         version: 2.9.0
@@ -224,7 +224,7 @@ importers:
         version: 5.0.4
       zephyr-metro-plugin:
         specifier: 1.2.4
-        version: 1.2.4(@module-federation/metro@2.9.0(@babel/types@7.29.15)(metro-config@0.82.5)(metro-file-map@0.82.5)(metro-resolver@0.82.5)(metro-source-map@0.82.5)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))(react@19.3.1)(typescript@5.0.4))(@rnef/tools@0.7.28)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))
+        version: 1.2.4(@module-federation/metro@2.9.4(@babel/types@7.29.15)(metro-config@0.82.5)(metro-file-map@0.82.5)(metro-resolver@0.82.5)(metro-source-map@0.82.5)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))(react@19.3.1)(typescript@5.0.4))(@rnef/tools@0.7.28)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))
       zephyr-metro-rnef-plugin:
         specifier: workspace:*
         version: link:../../packages/zephyr-metro-rnef-plugin
@@ -254,11 +254,11 @@ importers:
         specifier: 7.29.15
         version: 7.29.15
       '@module-federation/metro':
-        specifier: 2.9.0
-        version: 2.9.0(@babel/types@7.29.15)(metro-config@0.82.5)(metro-file-map@0.82.5)(metro-resolver@0.82.5)(metro-source-map@0.82.5)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))(react@19.3.1)(typescript@5.0.4)
+        specifier: 2.9.4
+        version: 2.9.4(@babel/types@7.29.15)(metro-config@0.82.5)(metro-file-map@0.82.5)(metro-resolver@0.82.5)(metro-source-map@0.82.5)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))(react@19.3.1)(typescript@5.0.4)
       '@module-federation/metro-plugin-rnef':
         specifier: 2.9.0
-        version: 2.9.0(@module-federation/metro@2.9.0(@babel/types@7.29.15)(metro-config@0.82.5)(metro-file-map@0.82.5)(metro-resolver@0.82.5)(metro-source-map@0.82.5)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))(react@19.3.1)(typescript@5.0.4))(@rnef/tools@0.7.28)
+        version: 2.9.0(@module-federation/metro@2.9.4(@babel/types@7.29.15)(metro-config@0.82.5)(metro-file-map@0.82.5)(metro-resolver@0.82.5)(metro-source-map@0.82.5)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))(react@19.3.1)(typescript@5.0.4))(@rnef/tools@0.7.28)
       '@module-federation/runtime':
         specifier: 2.9.0
         version: 2.9.0
@@ -318,7 +318,7 @@ importers:
         version: 5.0.4
       zephyr-metro-plugin:
         specifier: 1.2.4
-        version: 1.2.4(@module-federation/metro@2.9.0(@babel/types@7.29.15)(metro-config@0.82.5)(metro-file-map@0.82.5)(metro-resolver@0.82.5)(metro-source-map@0.82.5)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))(react@19.3.1)(typescript@5.0.4))(@rnef/tools@0.7.28)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))
+        version: 1.2.4(@module-federation/metro@2.9.4(@babel/types@7.29.15)(metro-config@0.82.5)(metro-file-map@0.82.5)(metro-resolver@0.82.5)(metro-source-map@0.82.5)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))(react@19.3.1)(typescript@5.0.4))(@rnef/tools@0.7.28)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))
       zephyr-metro-rnef-plugin:
         specifier: workspace:*
         version: link:../../packages/zephyr-metro-rnef-plugin
@@ -326,14 +326,14 @@ importers:
   packages/zephyr-metro-rnef-plugin:
     dependencies:
       '@module-federation/metro':
-        specifier: 2.9.0
-        version: 2.9.0(@babel/types@7.29.15)(metro-config@0.82.5)(metro-file-map@0.82.5)(metro-resolver@0.82.5)(metro-source-map@0.82.5)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))(react@19.3.1)(typescript@5.0.4)
+        specifier: 2.9.4
+        version: 2.9.4(@babel/types@7.29.15)(metro-config@0.82.5)(metro-file-map@0.82.5)(metro-resolver@0.82.5)(metro-source-map@0.82.5)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))(react@19.3.1)(typescript@5.0.4)
       '@rnef/tools':
         specifier: '*'
         version: 0.7.28
       zephyr-metro-plugin:
         specifier: 1.2.4
-        version: 1.2.4(@module-federation/metro@2.9.0(@babel/types@7.29.15)(metro-config@0.82.5)(metro-file-map@0.82.5)(metro-resolver@0.82.5)(metro-source-map@0.82.5)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))(react@19.3.1)(typescript@5.0.4))(@rnef/tools@0.7.28)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))
+        version: 1.2.4(@module-federation/metro@2.9.4(@babel/types@7.29.15)(metro-config@0.82.5)(metro-file-map@0.82.5)(metro-resolver@0.82.5)(metro-source-map@0.82.5)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))(react@19.3.1)(typescript@5.0.4))(@rnef/tools@0.7.28)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))
 
 packages:
 
@@ -1574,8 +1574,8 @@ packages:
   '@jridgewell/trace-mapping@0.3.31':
     resolution: {integrity: sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==}
 
-  '@module-federation/dts-plugin@2.9.0':
-    resolution: {integrity: sha512-uMGqEG/p9odG2BVr7WRbBe2OgrvzBd3LPzcp5WP+bm3djBdUJ4PZ3ozqKp6qpy+NFnlh6vnM815Xn6AXkKy1Vw==}
+  '@module-federation/dts-plugin@2.9.4':
+    resolution: {integrity: sha512-vh2cVdYx356nFXdLDXsW4F5Eh4NWRZp92hfeX1v3kYEikQ0VsXaxVIY6i0zdDouOcT/+YNIahP9OEOI2agOXEg==}
     peerDependencies:
       typescript: ^4.9.0 || ^5.0.0 || ^6.0.0 || ^7.0.0
       vue-tsc: '>=1.0.24'
@@ -1586,17 +1586,17 @@ packages:
   '@module-federation/error-codes@2.9.4':
     resolution: {integrity: sha512-4JjaxBlQisDfkCTnMC4BaHphJRnlIYeobBNCgYSQY8xSnh1Y6rFFBHX7gyObDTJk66IrAB765G7xA9VYCcLB/g==}
 
-  '@module-federation/managers@2.9.0':
-    resolution: {integrity: sha512-8KhB2PF4g+M0hGaethU1H4GVWabLn5sF5TvnM6VxgAcDL4TfLY8aC/YobAXHG/SV0jpU5lsGe6s6xy6ccV0MQw==}
+  '@module-federation/managers@2.9.4':
+    resolution: {integrity: sha512-lUrZ0NNloZ29xqafwNah82a/1RgW+RRgpbPGnKaXUptENpGiH9Ky3wqmAGSrQCNtv2o9N+UbzLjGVyT4T+qJpA==}
 
   '@module-federation/metro-plugin-rnef@2.9.0':
     resolution: {integrity: sha512-b+5YE/G/vpmxXeo5Q3UDzwpUB7ZOFb7nEcddennvhtkaNm67ZrIoH3kGusylzG3nZsQz2inZroIhzxnblOeQAw==}
     peerDependencies:
-      '@module-federation/metro': 2.9.0
+      '@module-federation/metro': 2.9.4
       '@rnef/tools': ^0.7.18
 
-  '@module-federation/metro@2.9.0':
-    resolution: {integrity: sha512-IkTbg5eNaEfl+pTFxu9d0JUySmPRGByMQCVmZ2ivI/J/ivHYGYM2KwNQR1iI2pJr6zPHSLFA45fozRnFjvk9ww==}
+  '@module-federation/metro@2.9.4':
+    resolution: {integrity: sha512-/EDnAo+HbqnVOWLf6N03xyjJ13L8GXHlvbbJ+e56DQq37JyNiPjqjWGnMKsjKBppQBPrz9CkZ17hS7E7gWR41g==}
     peerDependencies:
       '@babel/types': ^7.25.0
       metro: ^0.82.1
@@ -1621,8 +1621,8 @@ packages:
   '@module-federation/sdk@2.9.0':
     resolution: {integrity: sha512-IMjObgBGQTXd33jTTCYcxvz8iOQGLsZ2QIPOj90rDxuBtJsN4WJwYyXqligrhY/e5p/BipUPdbIgKmWL7zFhTw==}
 
-  '@module-federation/third-party-dts-extractor@2.9.0':
-    resolution: {integrity: sha512-R1Xuqnqzw6wQxWV3yU9fX1FydXAeZF2TNVFAVo1N1oLBA2j5y7aUO/Fc3VSNgd9/gxMzJgTVBdA+nMiD2SFCgg==}
+  '@module-federation/third-party-dts-extractor@2.9.4':
+    resolution: {integrity: sha512-eD8jYf7tiF1gg9v503xL4+VKIgza6RmQSQXUlYiFlR25h9JMQY1u6mmLWxJ4zuxYsd0lK51DaCJk7MyRBF3/ww==}
 
   '@nicolo-ribaudo/eslint-scope-5-internals@5.1.1-v1':
     resolution: {integrity: sha512-54/JRvkLIzzDWshCWfuhadfrfZVPiElY8Fcgmg1HroEly/EDSszzhBAsarCux+D/kOslTRquNzuyGSmUSTTHGg==}
@@ -2062,8 +2062,8 @@ packages:
     resolution: {integrity: sha512-+Ut8d9LLqwEvHHJl1+PIHqoyDxFgVN847JTVM3Izi3xHDWPE4UtzzXysMZQs64DMcrJfBeS/uoEP4AD3HQHnQQ==}
     engines: {node: '>=12.0'}
 
-  adm-zip@0.6.0:
-    resolution: {integrity: sha512-XleryMhbuksdKtofnWZ9Sk+4CUTbms4Mb/EU32SZwToAyZ5RgVos/ki8n+yr0LWHOGKuakbXTuuYNHLQjhddgg==}
+  adm-zip@0.6.1:
+    resolution: {integrity: sha512-Xwrja8nx9e5o2N1my4DsKCeKpdrnACyr1wtbPxBDgGzKzKyE9kRtBFA8mWldI+RVlD7CBZNWY/wQ2+ydwOR6kQ==}
     engines: {node: '>=14.0'}
 
   agent-base@6.0.2:
@@ -4733,8 +4733,8 @@ packages:
   undici-types@7.19.2:
     resolution: {integrity: sha512-qYVnV5OEm2AW8cJMCpdV20CDyaN3g0AjDlOGf1OW4iaDEx8MwdtChUp4zu4H0VP3nDRF/8RKWH+IPp9uW0YGZg==}
 
-  undici@7.29.0:
-    resolution: {integrity: sha512-IDxfleLmmbSskfWSUATiN1nfn2rDuvnMOqb5CWR92iIfojA0Ud+ulOAAEQ57LPr9rWmsreUyf5lwyao+7GNNVw==}
+  undici@7.30.1:
+    resolution: {integrity: sha512-03KrMbjIFDWQR5RNPrSw3bd1r12JpyFQl9/yxjUbJtqkjmllqC5lFjZh6ujeuJCKr8EOQvRW872Oy/az+nLYxg==}
     engines: {node: '>=20.18.1'}
 
   unicode-canonical-property-names-ecmascript@2.0.1:
@@ -4898,6 +4898,18 @@ packages:
       utf-8-validate:
         optional: true
 
+  ws@8.21.3:
+    resolution: {integrity: sha512-201TZ/kPWxoPr/OKWjquZR1SWKXcvxdH+e1xrx89b3YbmzLMFCLfnaG1HFIgWzJOEWZ7MvpK++odZufgYR50Rw==}
+    engines: {node: '>=10.0.0'}
+    peerDependencies:
+      bufferutil: ^4.0.1
+      utf-8-validate: '>=5.0.2'
+    peerDependenciesMeta:
+      bufferutil:
+        optional: true
+      utf-8-validate:
+        optional: true
+
   wsl-utils@0.1.0:
     resolution: {integrity: sha512-h3Fbisa2nKGPxCpm89Hk33lBLsnaGBvctQopaBSOW/uIs6FTe1ATyAnKFJrzVs9vpGdsTe73WF3V4lIsk4Gacw==}
     engines: {node: '>=18'}
@@ -4957,7 +4969,7 @@ packages:
   zephyr-metro-plugin@1.2.4:
     resolution: {integrity: sha512-SRPweSgZDQxGjj/3NUNwthOYDzgLJd70EtMi6shTZ7PkDjiKdxMA1fsXgKV74kcx6K2oaR/ihueH1Y9z/iLWVw==}
     peerDependencies:
-      '@module-federation/metro': 2.9.0
+      '@module-federation/metro': 2.9.4
       '@rnef/tools': ^0.7.28 || ^0.8.0
       metro: '>=0.70.0'
       react-native: '>=0.60.0'
@@ -6493,37 +6505,37 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  '@module-federation/dts-plugin@2.9.0(typescript@5.0.4)':
+  '@module-federation/dts-plugin@2.9.4(typescript@5.0.4)':
     dependencies:
       '@module-federation/error-codes': 2.9.4
-      '@module-federation/managers': 2.9.0
+      '@module-federation/managers': 2.9.4
       '@module-federation/sdk': 2.9.0
-      '@module-federation/third-party-dts-extractor': 2.9.0
-      adm-zip: 0.6.0
-      isomorphic-ws: 5.0.0(ws@8.21.0)
+      '@module-federation/third-party-dts-extractor': 2.9.4
+      adm-zip: 0.6.1
+      isomorphic-ws: 5.0.0(ws@8.21.3)
       typescript: 5.0.4
-      undici: 7.29.0
-      ws: 8.21.0
+      undici: 7.30.1
+      ws: 8.21.3
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
 
   '@module-federation/error-codes@2.9.4': {}
 
-  '@module-federation/managers@2.9.0':
+  '@module-federation/managers@2.9.4':
     dependencies:
       '@module-federation/sdk': 2.9.0
 
-  '@module-federation/metro-plugin-rnef@2.9.0(@module-federation/metro@2.9.0(@babel/types@7.29.15)(metro-config@0.82.5)(metro-file-map@0.82.5)(metro-resolver@0.82.5)(metro-source-map@0.82.5)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))(react@19.3.1)(typescript@5.0.4))(@rnef/tools@0.7.28)':
+  '@module-federation/metro-plugin-rnef@2.9.0(@module-federation/metro@2.9.4(@babel/types@7.29.15)(metro-config@0.82.5)(metro-file-map@0.82.5)(metro-resolver@0.82.5)(metro-source-map@0.82.5)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))(react@19.3.1)(typescript@5.0.4))(@rnef/tools@0.7.28)':
     dependencies:
-      '@module-federation/metro': 2.9.0(@babel/types@7.29.15)(metro-config@0.82.5)(metro-file-map@0.82.5)(metro-resolver@0.82.5)(metro-source-map@0.82.5)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))(react@19.3.1)(typescript@5.0.4)
+      '@module-federation/metro': 2.9.4(@babel/types@7.29.15)(metro-config@0.82.5)(metro-file-map@0.82.5)(metro-resolver@0.82.5)(metro-source-map@0.82.5)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))(react@19.3.1)(typescript@5.0.4)
       '@rnef/tools': 0.7.28
 
-  '@module-federation/metro@2.9.0(@babel/types@7.29.15)(metro-config@0.82.5)(metro-file-map@0.82.5)(metro-resolver@0.82.5)(metro-source-map@0.82.5)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))(react@19.3.1)(typescript@5.0.4)':
+  '@module-federation/metro@2.9.4(@babel/types@7.29.15)(metro-config@0.82.5)(metro-file-map@0.82.5)(metro-resolver@0.82.5)(metro-source-map@0.82.5)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))(react@19.3.1)(typescript@5.0.4)':
     dependencies:
       '@babel/types': 7.29.15
       '@expo/metro-runtime': 5.0.5(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))
-      '@module-federation/dts-plugin': 2.9.0(typescript@5.0.4)
+      '@module-federation/dts-plugin': 2.9.4(typescript@5.0.4)
       '@module-federation/runtime': 2.9.0
       '@module-federation/sdk': 2.9.0
       metro: 0.82.5
@@ -6553,7 +6565,7 @@ snapshots:
 
   '@module-federation/sdk@2.9.0': {}
 
-  '@module-federation/third-party-dts-extractor@2.9.0': {}
+  '@module-federation/third-party-dts-extractor@2.9.4': {}
 
   '@nicolo-ribaudo/eslint-scope-5-internals@5.1.1-v1':
     dependencies:
@@ -6929,9 +6941,7 @@ snapshots:
       metro-runtime: 0.82.5
     transitivePeerDependencies:
       - '@babel/core'
-      - bufferutil
       - supports-color
-      - utf-8-validate
 
   '@react-native/new-app-screen@0.80.3(@types/react@19.2.14)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))(react@19.3.1)':
     dependencies:
@@ -7316,7 +7326,7 @@ snapshots:
 
   adm-zip@0.5.17: {}
 
-  adm-zip@0.6.0: {}
+  adm-zip@0.6.1: {}
 
   agent-base@6.0.2:
     dependencies:
@@ -8883,9 +8893,9 @@ snapshots:
 
   isexe@2.0.0: {}
 
-  isomorphic-ws@5.0.0(ws@8.21.0):
+  isomorphic-ws@5.0.0(ws@8.21.3):
     dependencies:
-      ws: 8.21.0
+      ws: 8.21.3
 
   istanbul-lib-coverage@3.2.2: {}
 
@@ -9453,7 +9463,7 @@ snapshots:
   metro-source-map@0.82.5:
     dependencies:
       '@babel/traverse': 7.29.12
-      '@babel/traverse--for-generate-function-map': '@babel/traverse@7.29.12'
+      '@babel/traverse--for-generate-function-map': '@babel/traverse@7.29.16'
       '@babel/types': 7.29.11
       flow-enums-runtime: 0.0.6
       invariant: 2.2.4
@@ -10562,7 +10572,7 @@ snapshots:
 
   undici-types@7.19.2: {}
 
-  undici@7.29.0: {}
+  undici@7.30.1: {}
 
   unicode-canonical-property-names-ecmascript@2.0.1: {}
 
@@ -10716,6 +10726,8 @@ snapshots:
 
   ws@8.21.0: {}
 
+  ws@8.21.3: {}
+
   wsl-utils@0.1.0:
     dependencies:
       is-wsl: 3.1.1
@@ -10788,7 +10800,7 @@ snapshots:
 
   zephyr-edge-contract@1.2.4: {}
 
-  zephyr-metro-plugin@1.2.4(@module-federation/metro@2.9.0(@babel/types@7.29.15)(metro-config@0.82.5)(metro-file-map@0.82.5)(metro-resolver@0.82.5)(metro-source-map@0.82.5)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))(react@19.3.1)(typescript@5.0.4))(@rnef/tools@0.7.28)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1)):
+  zephyr-metro-plugin@1.2.4(@module-federation/metro@2.9.4(@babel/types@7.29.15)(metro-config@0.82.5)(metro-file-map@0.82.5)(metro-resolver@0.82.5)(metro-source-map@0.82.5)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))(react@19.3.1)(typescript@5.0.4))(@rnef/tools@0.7.28)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1)):
     dependencies:
       metro: 0.82.5
       react-native: 0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1)
@@ -10796,7 +10808,7 @@ snapshots:
       zephyr-agent: 1.2.4
       zephyr-edge-contract: 1.2.4
     optionalDependencies:
-      '@module-federation/metro': 2.9.0(@babel/types@7.29.15)(metro-config@0.82.5)(metro-file-map@0.82.5)(metro-resolver@0.82.5)(metro-source-map@0.82.5)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))(react@19.3.1)(typescript@5.0.4)
+      '@module-federation/metro': 2.9.4(@babel/types@7.29.15)(metro-config@0.82.5)(metro-file-map@0.82.5)(metro-resolver@0.82.5)(metro-source-map@0.82.5)(metro@0.82.5)(react-native@0.80.0(@babel/core@7.29.13)(@react-native-community/cli@19.1.2(typescript@5.0.4))(@types/react@19.2.14)(react@19.3.1))(react@19.3.1)(typescript@5.0.4)
       '@rnef/tools': 0.7.28
     transitivePeerDependencies:
       - supports-color
