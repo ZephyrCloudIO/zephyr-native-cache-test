@@ -42,7 +42,7 @@
     "@rnef/platform-ios": "0.7.28",
     "@rnef/plugin-metro": "0.7.28",
     "@types/jest": "29.5.14",
-    "@types/lodash": "4.17.24",
+    "@types/lodash": "4.17.28",
     "@types/react": "19.2.14",
     "@types/react-test-renderer": "19.1.0",
     "eslint": "8.57.1",
